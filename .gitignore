@@ -1,0 +1,6 @@
+**/.idea/
+**/.env.local
+**/.env.*.local
+**/config/application.properties
+**/uploadPath/
+**/logs/
